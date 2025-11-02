@@ -1,0 +1,107 @@
+input, select{
+    border: 1px solid grey;
+    border-radius: 0;
+    background-color: white;
+}
+
+.actions{
+    padding: 5px 50px;
+    background-color: #d3d3d3;
+    margin-bottom: 15px;
+}
+
+.actions>button{
+    padding: 5px 8px;
+    border: none;
+    border-radius: 0;
+    color: white;
+    margin: 0px 5px;
+}
+
+
+.formContainer{
+    width: 100%;
+    border: 1px solid #ef9b1b;
+    margin-bottom: 15px;
+}
+
+.formContainer>p{
+    padding: 8px;
+    background-color: #ef9b1b;
+    color: white;
+}
+
+.formContainer>div{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 15% 25% 15% 25%;
+    grid-gap: 10px;
+    text-align: right;
+}
+
+.formContainer>div>span>input{
+    padding: 3px 5px;
+}
+
+.formContainer>div>span>div{
+    display: flex;
+    justify-content: flex-start;
+    gap: 2px;
+}
+
+.formContainer>div>span{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.formContainer>div>span>div>span{
+    display: flex;
+    gap: 10px;
+}
+.formContainer>div>span>div{
+    display: flex;
+    gap: 25px;
+}
+
+.formContainer>div>textarea{
+    padding: 3px 5px;
+    font-size: 15px;
+}
+
+.formContainer>div>p{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.formContainer>div>select{
+    padding: 3px 5px;
+}
+
+.formContainer>div>input{
+    padding: 3px 5px;
+}
+
+.buttonChk{
+    background-color: green;
+}
+
+.buttonRef{
+    background-color:#F58329;
+}
+
+.buttonExp{
+    background-color:grey;
+}
+
+@media (max-width: 768px) {
+    .formContainer>div{
+        grid-template-columns: 40% 60%;
+    }
+
+    .formContainer>div>span{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+}

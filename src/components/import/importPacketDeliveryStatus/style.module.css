@@ -1,0 +1,65 @@
+.note{
+    padding: 20px;
+    border: 1px solid rgb(207, 206, 206);
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.actions{
+    padding: 5px 50px;
+    background-color: #d3d3d3;
+    margin-bottom: 15px;
+}
+
+.actions>button{
+    padding: 5px 8px;
+    border: none;
+    border-radius: 0;
+    color: white;
+    margin: 0px 5px;
+}
+
+.buttonChk{
+    background-color: green;
+}
+
+.buttonRef{
+    background-color:#F58329;
+}
+
+.buttonExp{
+    background-color:grey;
+}
+
+
+.form{
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.formContainer{
+    padding: 0;
+    overflow-y: auto;
+}
+
+.formContainer>input{
+    border-radius: 5px;
+    border: none;
+}
+
+.formContainer{
+    width: 100%;
+    border: 1px solid #ef9b1b;
+    margin-bottom: 15px;
+}
+
+.formContainer>p{
+    padding: 8px;
+    background-color: #ef9b1b;
+    color: white;
+}
+
+.formContainer>div{
+    overflow-y: auto;
+    padding: 0;
+}

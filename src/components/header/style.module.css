@@ -1,0 +1,137 @@
+.header{
+    display: flex;
+    height: 7%;
+    background-color: #122540;
+    /* background-color: #503D58; */
+    justify-content: space-between;
+    padding: 0px 5%;
+    align-items: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.left{
+    height: 100%;
+    margin-left: -30px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo{
+    height: 100%;
+    scale: 1.2;
+    object-fit: contain;
+}
+
+.right{
+    display: flex;
+}
+
+.c1{
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    padding-right: 10px;
+    border-right: 1px solid white;
+}
+
+.c1>input, .c1>select{
+    width: 180px;
+    padding: 8px 10px;
+    margin-right: 5px;
+    border: none;
+}
+
+input:focus{
+    outline: none;
+}
+
+.uname{
+    display: flex;
+    align-items: center;
+}
+
+.uname>p{
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.searchIcon:hover{
+    scale: 1.2;
+    transition-delay: .2s;
+    transition: ease-in-out;
+}
+
+.menu{
+    display: none;
+}
+
+.user{
+    display: none;
+}
+
+@media (max-width: 768px) {
+ .header{
+    flex-direction: column;
+    height: auto;
+    padding-inline: 20px;
+    padding-bottom: 5px;
+    position: relative;
+ }
+ .left{
+    width: 100%;
+    margin: 0;
+    padding-block: 5px  ;
+    display: flex;
+    justify-content: space-between;
+ }
+ .logo{
+    height: 30px;
+ }
+ .menu{
+    display: block;
+    font-size: 30px;
+ }
+
+ .right{
+    flex-direction: column;
+    width: 100%;
+    gap: 5px;
+ }
+
+ .right>div{
+    height: 25px;
+    width: 100%;
+    justify-content: space-between;
+ }
+
+ .right>div input, .right>div select{
+    width: 80%;
+    height: 25px;
+    padding: 0 5px;
+ }
+ .uname{
+    display: none;
+ }
+ .user{
+    display: block;
+    font-size: 22px;
+ }
+ .contextMenu{
+    padding-block: 10px;
+    padding-inline: 30px;
+    background-color: red;
+    position: absolute;
+    right: 0;
+    top: 100px;
+ }
+ .contextMenu>ul{
+    list-style: none;
+ }
+ .contextMenu>ul>li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+ }
+}

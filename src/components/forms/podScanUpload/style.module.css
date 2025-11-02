@@ -1,0 +1,79 @@
+input, select{
+    border: 1px solid grey;
+    border-radius: 0;
+    background-color: white;
+}
+
+.actions{
+    padding: 5px 50px;
+    background-color: #d3d3d3;
+}
+
+.actions>button{
+    padding: 5px 8px;
+    border: none;
+    border-radius: 0;
+    color: white;
+    margin: 0px 5px;
+}
+
+
+.formContainer{
+    width: 100%;
+    border: 1px solid #ef9b1b;
+    margin-bottom: 15px;
+}
+
+.formContainer>p{
+    padding: 8px;
+    background-color: #ef9b1b;
+    color: white;
+}
+
+.formContainer>div{
+    padding: 20px 20px;
+    display: grid;
+    grid-template-columns: 12% 20% 12% 20% 12% 20%;
+    text-align: right;
+    grid-gap: 10px;
+}
+
+.formContainer>div>input, .formContainer>div>select{
+    padding: 3px 5px;
+    width: 100%;
+}
+
+.formContainer>div>span>input{
+    padding: 3px 5px;
+}
+.formContainer>div>span{
+    display: flex;
+    justify-content: space-between;
+}
+
+.buttonChk{
+    background-color: green;
+}
+
+.buttonRef{
+    background-color:#F58329;
+}
+
+.uploadBtn{
+    padding: 4px 10px;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.uploadBtn .icon{
+    color: dodgerblue;
+}
+
+@media (max-width: 768px) {
+    .formContainer>div{
+        grid-template-columns: 40% 60%;
+    }
+}
